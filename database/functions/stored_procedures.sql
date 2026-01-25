@@ -1,0 +1,3 @@
+-- TODO: Stored procedures
+-- TODO: Procedimiento para procesamiento de ventas
+-- TODO: Procedimiento para cálculo de inventario

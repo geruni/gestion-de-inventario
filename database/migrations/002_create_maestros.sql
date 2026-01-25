@@ -1,0 +1,2 @@
+-- Migración 002: Crear tablas maestras
+-- TODO: Usuario, Producto, Variante, Precio

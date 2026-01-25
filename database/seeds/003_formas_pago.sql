@@ -1,0 +1,2 @@
+-- Seed 003: Formas de pago
+-- TODO: Efectivo, Tarjeta, Transferencia, etc.

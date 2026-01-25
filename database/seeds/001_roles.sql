@@ -1,0 +1,2 @@
+-- Seed 001: Roles de usuario
+-- TODO: Admin, Vendedor, Almacenista, etc.

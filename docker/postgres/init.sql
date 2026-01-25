@@ -1,0 +1,2 @@
+-- TODO: Script de inicialización de PostgreSQL
+-- TODO: Ejecutado al crear el contenedor

@@ -1,0 +1,2 @@
+-- Migración 004: Crear tablas de bitácoras
+-- TODO: Movimiento, Venta, Compra, etc.

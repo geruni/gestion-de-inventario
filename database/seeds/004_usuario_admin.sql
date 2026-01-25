@@ -1,0 +1,2 @@
+-- Seed 004: Usuario administrador inicial
+-- TODO: Usuario admin por defecto

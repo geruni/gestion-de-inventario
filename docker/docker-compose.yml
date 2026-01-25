@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  # TODO: Configurar servicios Docker
+  # - PostgreSQL
+  # - Backend (FastAPI)
+  # - Frontend (Nginx)
+
+  postgres:
+    image: postgres:15
+    container_name: inventario-db
+    environment:
+      POSTGRES_USER: inventario_user
+      POSTGRES_PASSWORD: inventario_pass
+      POSTGRES_DB: inventario_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  # backend:
+  #   TODO: Configurar servicio backend
+
+  # frontend:
+  #   TODO: Configurar servicio frontend
+
+volumes:
+  postgres_data:

@@ -1,0 +1,2 @@
+-- Migración 003: Crear tablas de parque
+-- TODO: Inventario, Lote

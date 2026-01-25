@@ -1,0 +1,2 @@
+-- Seed 002: Segmentos de productos
+-- TODO: Datos iniciales de segmentos

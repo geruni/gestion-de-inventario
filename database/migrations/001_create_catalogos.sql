@@ -1,0 +1,2 @@
+-- Migración 001: Crear tablas de catálogos
+-- TODO: Segmento, Familia, Clase, Marca, etc.

@@ -1,0 +1,3 @@
+-- TODO: Triggers para la base de datos
+-- TODO: Trigger para actualizar stock automáticamente
+-- TODO: Trigger para auditoría

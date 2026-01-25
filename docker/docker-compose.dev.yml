@@ -1,0 +1,5 @@
+version: '3.8'
+
+# TODO: Configuración para desarrollo
+# TODO: Hot reload habilitado
+# TODO: Volúmenes de código montados
